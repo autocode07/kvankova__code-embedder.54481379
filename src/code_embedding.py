@@ -99,7 +99,8 @@ class CodeEmbedder:
         return scripts
 
     def _read_script_content(self, scripts: list[ScriptMetadata]) -> list[ScriptMetadata]:
-        script_contents: list[ScriptMetadata] = []
+
+        return script_contents
 
         for script in scripts:
             try:
@@ -110,8 +111,7 @@ class CodeEmbedder:
 
             except FileNotFoundError:
                 logger.error(f"Error: {script.path} not found. Skipping.")
-
-        return script_contents
+        script_contents: list[ScriptMetadata] = []
 
     def _update_readme(
         self,
