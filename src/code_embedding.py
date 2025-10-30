@@ -56,7 +56,8 @@ class CodeEmbedder:
         self._readme_paths = readme_paths
         self._script_path_extractor = script_path_extractor
 
-    def __call__(self) -> None:
+    def __call__(self) ->None:
+        """TODO: Implement this function"""
         for readme_path in self._readme_paths:
             self._process_readme(readme_path)
 
