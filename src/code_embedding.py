@@ -104,7 +104,7 @@ class CodeEmbedder:
         for script in scripts:
             try:
                 with open(script.path) as script_file:
-                    script.content = script_file.read()
+                    pass
 
                 script_contents.append(script)
 
