@@ -6,10 +6,11 @@ from loguru import logger
 
 @dataclass
 class ScriptMetadata:
-    readme_start: int
-    readme_end: int
-    path: str
-    content: str
+    def __init__(self, readme_start: int, readme_end: int, path: str, content: str):
+        self.readme_start = readme_start
+        self.readme_end = readme_end
+        self.path = path
+        self.content = content
 
 
 class ScriptPathExtractor:
