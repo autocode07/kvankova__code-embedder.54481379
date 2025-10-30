@@ -22,13 +22,6 @@ class ScriptPathExtractor:
         scripts = []
         current_block = None
 
-        for row, line in enumerate(readme_content):
-            if self._is_code_block_start(line):
-                current_block = self._start_new_block(line, row)
-            elif self._is_code_block_end(line) and current_block:
-                scripts.append(self._finish_current_block(current_block, row))
-                current_block = None
-
         return scripts
 
     def _is_code_block_start(self, line: str) -> bool:
